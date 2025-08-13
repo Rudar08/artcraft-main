@@ -94,7 +94,7 @@ root/
 │   │   └── App.jsx
 ```
 
-
+## Socials
 
 📫 [Email](mailto:rudar1308@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/rudar-attri/)
