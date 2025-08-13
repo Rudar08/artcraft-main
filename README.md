@@ -94,23 +94,10 @@ root/
 │   │   └── App.jsx
 ```
 
-## 👨‍💻 Author
 
-<table>
-<tr>
-  <td align="center">
-    <a href="https://sharad.is-a.dev/">
-      <img src="https://avatars.githubusercontent.com/u/85397332?v=4" width="100px;" alt="Sharad's Avatar"/>
-      <br />
-      <sub><b>Sharad Chandel</b></sub>
-    </a>
-  </td>
-</tr>
-</table>
 
-📫 [Email](mailto:sharadchandel2005@email.com)
-🔗 [LinkedIn](https://www.linkedin.com/in/sharadchandel2005/)
-🌐 [Portfolio](https://sharad.is-a.dev/)
+📫 [Email](mailto:rudar1308@gmail.com)
+🔗 [LinkedIn](https://www.linkedin.com/in/rudar-attri/)
 
 ## 📝 License
 
