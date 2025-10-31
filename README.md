@@ -45,11 +45,6 @@
 
 > Some features require login. Use the below credentials or register a new account.
 
-### 👤 User Login:
-
-- **Email:** `sharad@gmail.com`
-- **Password:** `123`
-
 ### 🛠️ Admin Login:
 
 - **Email:** `admin@gmail.com`
