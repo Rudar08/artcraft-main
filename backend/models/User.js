@@ -1,5 +1,17 @@
 const mongoose = require('mongoose');
 
+const addressSchema = new mongoose.Schema({
+  fullname: string,
+  street: string,
+  city: string,
+  state: string,
+  zipCode: string,
+  isDefault: {
+    type: Boolean,
+    default: false
+  }
+})
+
 const userSchema = new mongoose.Schema({
   name: {
     type: String,
@@ -29,4 +41,5 @@ const userSchema = new mongoose.Schema({
   timestamps: true
 });
 
+module.exports = moongose.model('Address', addressSchema);
 module.exports = mongoose.model('User', userSchema); 
